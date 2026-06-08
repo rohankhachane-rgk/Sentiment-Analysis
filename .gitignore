@@ -1,0 +1,13 @@
+# .gitignore
+
+**pycache**/
+*.pyc
+.ipynb_checkpoints/
+.env
+venv/
+.venv/
+data/
+*.csv
+*.xlsx
+.DS_Store
+Thumbs.db
